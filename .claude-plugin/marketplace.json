@@ -1,0 +1,13 @@
+{
+  "name": "claude-skills",
+  "owner": {
+    "name": "nauski"
+  },
+  "plugins": [
+    {
+      "name": "self-improving-claude-md",
+      "source": "./plugins/self-improving-claude-md",
+      "description": "Stop-hook reflector that proposes CLAUDE.md updates from each session's git diff. Advisory only."
+    }
+  ]
+}

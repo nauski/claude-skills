@@ -1,0 +1,15 @@
+{
+  "name": "self-improving-claude-md",
+  "version": "0.1.0",
+  "description": "A Stop hook that reflects on each session's git diff and proposes CLAUDE.md updates when conventions drift. Advisory only — never auto-edits. Install/uninstall per project via the bundled skill.",
+  "author": {
+    "name": "nauski"
+  },
+  "keywords": [
+    "claude-md",
+    "hooks",
+    "self-improving",
+    "documentation",
+    "drift"
+  ]
+}
